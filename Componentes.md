@@ -9,5 +9,4 @@ El front-end de la aplicación se ha desarrollado utilizando la versión 9.1 de 
 * Componente "mod-datos" al cual se accede desde el botón de "espacios" del gerente y permite modificar los datos de un espacio en concreto.
 * Componente "mod-horario" permite visualizar los horarios de un espacio en concreto.
 * Componente "reserva" es la ventana desde la cual los usuarios pueden solicitar realizar una reserva de un espacio previamente buscado y seleccionado.
-* Carpeta "servicios" en esta carpeta se almacenan una serie de servicios que se utilizan para realizar las peticiones http del cliente (los servicos espacios, gerente y reservas), poder manejar las reservas/espacios seleccionados entre ventanas (con el servicio sesion) y para realizar algunas conversiones de algunos de los campos de los objetos utilizados en las peticiones (en el servicio parser) como por ejemplo equipamientoArray y diaArray a String. 
 * Componente "ventana-dialogo" es una ventana emergente que se utiliza para mostrar distintos mensajes al usuario, como por ejemplo feedback de las llamadas al servidor, para saber si se han realizado corrrectamente.
