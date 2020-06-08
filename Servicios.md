@@ -1,1 +1,1 @@
-sss
+En la carpeta "servicios" se almacenan una serie de servicios que se utilizan para realizar las peticiones http del cliente (los servicos espacios, gerente y reservas), poder manejar las reservas/espacios seleccionados entre ventanas (con el servicio sesion) y para realizar algunas conversiones de algunos de los campos de los objetos utilizados en las peticiones (en el servicio parser) como por ejemplo equipamientoArray y diaArray a String. 
